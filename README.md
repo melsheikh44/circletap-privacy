@@ -2,7 +2,7 @@
 
 **Effective date:** 9.12.2026
 
-Circle Tap ("the game", "we", "us") is a free game for Android published by TapNova Studios. This policy explains what information the game and the services it uses handle. You can contact us at mohammadelsheikh44@gmail.com.
+Circle Tap ("the game", "we", "us") is a free game for Android published by TapNova Studios. This policy explains what information the game and the services it uses handle. You can contact us at TapNova.Studios@outlook.com.
 
 ## 1. Information stored on your device
 
@@ -35,7 +35,7 @@ Where data protection law applies, we rely on your consent for the advertising f
 
 ## 5. Your rights
 
-Depending on where you live, you may have the right to access, correct, delete, or restrict the processing of your personal data, and to complain to your local data protection authority. Because the advertising data is processed by Google, you can use Google's own privacy tools for it, or contact us at mohammadelsheikh44@gmail.com and we will help where we can.
+Depending on where you live, you may have the right to access, correct, delete, or restrict the processing of your personal data, and to complain to your local data protection authority. Because the advertising data is processed by Google, you can use Google's own privacy tools for it, or contact us at TapNova.Studios@outlook.com and we will help where we can.
 
 ## 6. Children
 
@@ -47,4 +47,4 @@ We may update this policy from time to time. The latest version will always be a
 
 ## 8. Contact
 
-TapNova Studios, mohammadelsheikh44@gmail.com
+TapNova Studios, TapNova.Studios@outlook.com
